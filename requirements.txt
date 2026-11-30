@@ -1,4 +1,3 @@
-REQUIREMENTS:
 openv-python
 cmake
 dlib==19.24.6
