@@ -1,6 +1,12 @@
 {
-    "email": "shamsiddinkamoliddinov234@gmail.com",
+    "email": "",
     "smtp_server": "smtp.gmail.com",
     "smtp_port": 587,
-    "password": "isff ilfm icld dfjy"
+    "password": "",
+    "security_mode": "starttls",
+    "timeout_seconds": 15.0,
+    "sender_name": "",
+    "subject_template": "Davomat Hisoboti {timestamp}",
+    "body_template": "Davomat hisoboti va ehtimollik tahlili ilova sifatida yuborildi.",
+    "auto_send_after_attendance": false
 }
