@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 opencv-python>=4.10.0
 numpy>=2.0.0
 onnxruntime>=1.20.0
@@ -7,3 +8,15 @@ openpyxl>=3.1.2
 matplotlib>=3.8.0
 scipy>=1.13.0
 pytest>=8.0.0
+=======
+openv-python
+cmake
+dlib==19.24.6
+face_recognition
+numpy
+tkinter
+pandas
+numpy
+os 
+threading
+>>>>>>> 6bf8ca6814855f708b12406e00676a420e23875d
